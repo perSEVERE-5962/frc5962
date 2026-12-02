@@ -1,0 +1,7 @@
+---
+title: Jack
+date: 2026-12-02 00:41:00 Z
+grad-year: 2031
+school: Innovation Academy Charter School
+---
+
