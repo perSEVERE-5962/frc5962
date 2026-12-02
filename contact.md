@@ -2,7 +2,7 @@
 title: Contact
 position: 5
 hero-title: Contact
-hero-img-url: "/uploads/MA%20Districts.jpeg"
+hero-img-url: "/uploads/original%20(10).jpeg"
 ---
 
 ## Contact Us
