@@ -1,7 +1,7 @@
 ---
 title: About
 position: 0
-hero-img-url: "/uploads/MA%20Districts.jpeg"
+hero-img-url: "/uploads/original%20(10).jpeg"
 hero-title: We Are Team 5962 <br>perSEVERE
 layout: default-with-hero
 ---
