@@ -1,7 +1,7 @@
 ---
 title: Jack
 date: 2026-12-02 00:41:00 Z
-position: 3
+position: 1
 grad-year: 2031
 school: Innovation Academy Charter School
 ---
