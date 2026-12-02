@@ -3,7 +3,7 @@ title: Resources
 date: 2019-05-01 15:52:00 Z
 position: 4
 hero-title: Resources
-hero-img-url: "/uploads/MA%20Districts.jpeg"
+hero-img-url: "/uploads/original%20(10).jpeg"
 ---
 
 Feel free to copy and borrow ideas from our resources, all we ask is that you [let us know](https://frcpersevere.com/contact) if you found them helpful. All of our CAD Files are STEP files, if you have trouble opening them please [contact us](https://frcpersevere.com/contact). More resources are coming. Stay tuned!
