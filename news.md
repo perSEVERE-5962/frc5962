@@ -1,7 +1,7 @@
 ---
 title: News
 position: 3
-hero-img-url: "/uploads/MA%20Districts.jpeg"
+hero-img-url: "/uploads/original%20(10).jpeg"
 hero-title: News
 ---
 
